@@ -1,4 +1,4 @@
-The each cell has X (Y/Z) format:
+The each cell has X (Y/Z) format:  
 
 **X**: Y / Z  
 **Y**: Number of bytes after compression  
