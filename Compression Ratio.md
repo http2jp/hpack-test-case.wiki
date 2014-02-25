@@ -1,9 +1,8 @@
-|{:13} |
 The each cell has X (Y/Z) format:
 
-**X**: Y / Z
-**Y**: Number of bytes after compression
-**Z**: Number of bytes before compression
+**X**: Y / Z  
+**Y**: Number of bytes after compression  
+**Z**: Number of bytes before compression  
 
 |story         |go-hpack                     |haskell-http2-diff           |haskell-http2-diff-huffman   |haskell-http2-linear         |haskell-http2-linear-huffman |haskell-http2-naive          |haskell-http2-naive-huffman  |haskell-http2-static         |haskell-http2-static-huffman |nghttp2                      |nghttp2-16384-4096           |nghttp2-512                  |node-http2-hpack             |node-http2-protocol          |twitter-hpack                |twitter-hpack-512            |
 |--------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|
